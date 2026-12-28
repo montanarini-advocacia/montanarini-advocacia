@@ -73,9 +73,9 @@ Esse trabalho mantém contato direto com debates institucionais sobre advocacia,
 
 ## Formação em tecnologia
 
-[![Asimov Academy](https://img.shields.io/badge/Asimov_Academy-92_horas_de_formação-14213D?style=for-the-badge&logo=python&logoColor=white)](https://asimov.academy/)
+[![Asimov Academy](https://img.shields.io/badge/Asimov_Academy-133_horas_de_formação-14213D?style=for-the-badge&logo=python&logoColor=white)](https://asimov.academy/)
 
-Concluí **92 horas de formação complementar pela Asimov Academy**, distribuídas entre inteligência artificial, agentes, automação, Python, análise de dados e desenvolvimento de aplicações.
+Concluí **24 cursos na Asimov Academy**, com **133 horas de formação complementar**.
 
 <details>
 <summary><strong>Inteligência artificial e LLMs</strong></summary>
@@ -83,8 +83,8 @@ Concluí **92 horas de formação complementar pela Asimov Academy**, distribuí
 - Fundamentos da IA Generativa, 4h
 - Explorando a API da OpenAI, 13h
 - Engenharia de Prompts, 6h
-- Por dentro das LLMs: como funcionam modelos como o ChatGPT?, 4h
-- Aplicações IA: Comece por aqui, 1h
+- Por dentro das LLMs - como funcionam modelos como o ChatGPT?, 4h
+- Aplicações IA - Comece por aqui, 1h
 
 </details>
 
@@ -94,10 +94,10 @@ Concluí **92 horas de formação complementar pela Asimov Academy**, distribuí
 - Criando agentes com GPT, 2h
 - Hermes Agent, 4h
 - Dominando Automações com n8n, 7h
-- Engenheiros de Agentes de IA, nível intermediário, 1h
+- Comece aqui - Nível intermediário Engenheiros de Agentes de IA, 1h
 - Dominando o OpenClaw, 5h
 - Masterclass Claude Code, 1h
-- Claude Desktop: Automatize tarefas do dia a dia, 5h
+- Claude Desktop - Automatize tarefas do dia a dia, 5h
 
 </details>
 
@@ -107,15 +107,21 @@ Concluí **92 horas de formação complementar pela Asimov Academy**, distribuí
 - Criando seu Setup para Programação Python, 8h
 - Aprendendo Python: Conceitos Básicos, 15h
 - Introdução à Lógica de Programação, 3h
-- Python para Dados: do zero à análise completa, 8h
+- Python para dados: do zero à análise completa, 8h
+- Pensando como um Programador (usando Python e IA), 8h
 
 </details>
 
 <details>
-<summary><strong>Desenvolvimento e colaboração</strong></summary>
+<summary><strong>Desenvolvimento, webdesign e colaboração</strong></summary>
 
 - Criando Aplicativos Web com Streamlit, 5h
-- Git e GitHub: Controle de Versão e Colaboração, 9h
+- Git e GitHub - Controle de Versão e Colaboração, 9h
+- Linux na Prática: S.O. mais Utilizado no Mercado, 8h
+- Coder Toolbox - Conceitos essenciais para programar com IA, 6h
+- Comece por aqui - Trilha Webdesign com IA, 1h
+- O Método para Criar Designs Absurdos com IA, 4h
+- Construindo sites profissionais com IA, 5h
 
 </details>
 
