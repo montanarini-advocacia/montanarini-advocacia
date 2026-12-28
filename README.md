@@ -160,8 +160,7 @@ Concluí **24 cursos na Asimov Academy**, com **133 horas de formação compleme
 
 ## Conteúdo jurídico
 
-[![Blog Criminal](https://img.shields.io/badge/Blog-Direito_Criminal-14213D?style=for-the-badge&logo=readme&logoColor=white)](https://montanarini.com.br/blog-criminal/)
-[![Blog Família e Sucessões](https://img.shields.io/badge/Blog-Família_e_Sucessões-1F6F8B?style=for-the-badge&logo=readme&logoColor=white)](https://montanarini.com.br/blog-familia-e-sucessoes/)
+[![Artigos jurídicos](https://img.shields.io/badge/Blog-Artigos_jur%C3%ADdicos-14213D?style=for-the-badge&logo=readme&logoColor=white)](https://www.montanarini.com.br/blog/)
 
 ## Redes e contato
 
