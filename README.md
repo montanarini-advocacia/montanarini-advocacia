@@ -26,6 +26,25 @@ Atualmente, estudo **inteligência artificial, programação em Python, automaç
 
 > Neste espaço, compartilho meus estudos, experimentos e projetos de tecnologia aplicada à gestão da advocacia.
 
+## 🚀 Projetos em destaque
+
+### [Meu primeiro projeto com Vibe Coding](https://github.com/montanarini-advocacia/2026.12.28-meu-primeiro-vibe-coding)
+
+**Como um advogado reconstruiu o website do próprio escritório sem saber programar.**
+
+Quando a empresa que cuidava do site do meu escritório encerrou suas atividades, precisei decidir entre contratar outra empresa ou aprender a reconstruí-lo.
+
+Resolvi aprender.
+
+Com o auxílio da inteligência artificial, reconstruí o site do zero. Descrevi em português o que queria, conferi cada página e solicitei os ajustes necessários.
+
+Neste estudo de caso, compartilho minha experiência, as ferramentas que utilizei e como os conhecimentos adquiridos no exercício da advocacia me ajudaram a orientar e revisar o trabalho da inteligência artificial.
+
+> **Eu não aprendi a programar. Aprendi a pedir e a conferir.**
+
+📖 [Conheça o projeto](https://github.com/montanarini-advocacia/2026.12.28-meu-primeiro-vibe-coding)  
+🌐 [Visite o site da Montanarini Advocacia](https://www.montanarini.com.br)
+
 ## Áreas de atuação do escritório
 
 - ⚖️ **Direito Penal e Processual Penal**
