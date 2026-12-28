@@ -2,13 +2,13 @@
 
 # Maurício Montanarini
 
-### Advogado Criminalista | Tribunal do Júri | Família e Sucessões | Imobiliário | Direito, Tecnologia e Inovação
+### Advogado Criminalista | Tribunal do Júri | Família e Sucessões | Imobiliário | Tecnologia e Inovação
 
 [![Advogado](https://img.shields.io/badge/Advogado-OAB%2FSP_377.887-14213D?style=for-the-badge&logo=scales&logoColor=white)](https://montanarini.com.br/)
 [![Fundador](https://img.shields.io/badge/Fundador-Montanarini_Advocacia-1F6F8B?style=for-the-badge&logo=briefcase&logoColor=white)](https://montanarini.com.br/)
 [![São Paulo](https://img.shields.io/badge/São_Paulo-Brasil-334155?style=for-the-badge&logo=googlemaps&logoColor=white)](https://montanarini.com.br/)
 
-*Direito sólido, visão contemporânea e tecnologia aplicada à prática jurídica.*
+*Sólida formação jurídica e inteligência artificial aplicada à gestão da advocacia.*
 
 </div>
 
@@ -16,36 +16,37 @@
 
 ## Sobre mim
 
-Sou advogado e fundador da **Montanarini Advocacia**, escritório criado em 2016 e voltado a uma atuação técnica, estratégica e personalizada.
+Sou advogado e fundador da **Montanarini Advocacia**, escritório multidisciplinar constituído em 2016, com atuação concentrada nas áreas de **Direito Penal e Processual Penal, Direito de Família e das Sucessões e Direito Imobiliário**.
 
-Minha prática está concentrada em **Direito Criminal, Direito de Família e das Sucessões e Direito Imobiliário**, com atenção à proteção de direitos, à condução responsável de conflitos sensíveis e à construção de soluções juridicamente seguras.
+A experiência na advocacia despertou meu interesse pelo desenvolvimento de soluções tecnológicas para os desafios que enfrento diariamente na administração do escritório.
 
-Também estudo e desenvolvo projetos na interseção entre **Direito e tecnologia**, com interesse em inteligência artificial, Python, automação e Legal Tech. Uso a tecnologia para melhorar a organização, a análise e a qualidade do trabalho jurídico, sempre com ética, segurança e responsabilidade profissional.
+Atualmente, estudo **inteligência artificial, programação em Python, automação e Legal Tech**. Desenvolvo, com o auxílio da inteligência artificial, projetos próprios voltados à gestão do escritório, à organização das rotinas profissionais e à automação de tarefas administrativas.
 
-> Este perfil reúne estudos, experimentos e projetos autorais relacionados a Direito, inteligência artificial e transformação digital da advocacia.
+É no exercício da advocacia que identifico os problemas para os quais procuro desenvolver soluções.
 
-## Áreas jurídicas
+> Neste espaço, compartilho meus estudos, experimentos e projetos de tecnologia aplicada à gestão da advocacia.
+
+## Áreas de atuação do escritório
 
 - ⚖️ **Direito Penal e Processual Penal**
 - 👨‍👩‍👧‍👦 **Direito de Família e das Sucessões**
 - 🏘️ **Direito Imobiliário**
-- 🔐 **Direito e Tecnologia**
 
-## Especialização acadêmica
+## Formação acadêmica e especializações
 
-- ⚖️ Direito Processual Penal
-- 🏘️ Negócios Imobiliários
-- 👨‍👩‍👧‍👦 Direito de Família e Sucessões
+- ⚖️ Pós-graduação em Direito Processual Penal
+- 🏘️ Pós-graduação em Negócios Imobiliários
+- 👨‍👩‍👧‍👦 Pós-graduando em Direito de Família e das Sucessões
 
 ## Atuação institucional
 
-Minha atuação profissional também inclui a participação como membro efetivo em comissões da **Ordem dos Advogados do Brasil, Seção São Paulo (OAB / SP)**:
+Participo como membro efetivo das seguintes comissões da **Ordem dos Advogados do Brasil, Seção São Paulo (OAB / SP)**:
 
 - Comissão Especial de Empreendedorismo Legal
 - Comissão Especial de Privacidade, Proteção de Dados e Inteligência Artificial
 - Comissão Permanente dos Direitos da Pessoa Idosa
 
-Esse trabalho mantém contato direto com debates institucionais sobre advocacia, inovação, proteção de dados e direitos da pessoa idosa.
+Minha participação nessas comissões permite acompanhar e contribuir para as discussões sobre o exercício da advocacia, o empreendedorismo jurídico, a proteção de dados, a inteligência artificial e os direitos da pessoa idosa.
 
 ## Tecnologia e stack
 
@@ -127,9 +128,10 @@ Concluí **24 cursos na Asimov Academy**, com **133 horas de formação compleme
 
 ## Estudos atuais
 
-- Aplicações responsáveis de **inteligência artificial no Direito**
-- Privacidade, proteção de dados e governança tecnológica
-- Formação contínua como **AI Designer, Analista de Dados e Engenheiro de Agentes de IA**
+- Inteligência artificial aplicada à gestão da advocacia.
+- Desenvolvimento de agentes de IA e automação de rotinas administrativas.
+- Privacidade, proteção de dados e governança tecnológica.
+- Formação contínua como **AI Designer, Analista de Dados e Engenheiro de Agentes de IA**.
 
 ## Princípios que orientam meu trabalho
 
@@ -157,7 +159,7 @@ Concluí **24 cursos na Asimov Academy**, com **133 horas de formação compleme
 <div align="center">
 
 **Montanarini Advocacia**  
-Direito Criminal • Direito Imobiliário • Família e Sucessões
+Direito Penal e Processual Penal • Direito de Família e das Sucessões • Direito Imobiliário
 
 <sub>Conteúdo informativo. A atuação jurídica observa o Estatuto da Advocacia, o Código de Ética e Disciplina e as normas da OAB.</sub>
 
