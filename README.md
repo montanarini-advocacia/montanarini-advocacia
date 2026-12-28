@@ -90,6 +90,8 @@ Minha participação nessas comissões permite acompanhar e contribuir para as d
 
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-FF5A36?style=flat-square&logo=github&logoColor=white)](https://github.com/openclaw/openclaw)
 [![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/NousResearch/hermes-agent)
+<a href="https://help.openai.com/pt-br/articles/20001530-getting-started-with-your-dot"><img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="OpenAI" width="20" height="20"> <img src="https://img.shields.io/badge/ChatGPT_Dot-107C68?style=flat-square" alt="ChatGPT Dot"></a>
+<a href="https://claude.com/resources/articles/claude-duet"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claude-color.svg" alt="Claude" width="20" height="20"> <img src="https://img.shields.io/badge/Claude_Duet-C96442?style=flat-square" alt="Claude Duet"></a>
 
 ## Formação em tecnologia
 
