@@ -30,7 +30,7 @@ It is through my legal practice that I identify the problems I seek to solve.
 
 ## 🚀 Featured projects
 
-### [My first Vibe Coding project](https://github.com/montanarini-advocacia/2026.12.28-meu-primeiro-vibe-coding)
+### [My first Vibe Coding project](https://github.com/montanarini-advocacia/2026.12.28-meu-primeiro-vibe-coding/blob/main/README.en.md)
 
 **How a lawyer rebuilt his own law firm’s website without knowing how to code.**
 
@@ -44,7 +44,7 @@ In this case study, I share my experience, the tools I used, and how my legal pr
 
 > **I didn’t learn to code. I learned how to ask and verify.**
 
-📖 [Explore the project](https://github.com/montanarini-advocacia/2026.12.28-meu-primeiro-vibe-coding)  
+📖 [Explore the project](https://github.com/montanarini-advocacia/2026.12.28-meu-primeiro-vibe-coding/blob/main/README.en.md)  
 🌐 [Visit the Montanarini Advocacia website](https://www.montanarini.com.br)
 
 ## Practice areas
