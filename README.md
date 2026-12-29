@@ -2,6 +2,8 @@
 
 # Dr. Maurício Montanarini
 
+**🇧🇷 Português** | [🇺🇸 English](https://github.com/montanarini-advocacia/montanarini-advocacia/blob/main/README.en.md)
+
 ### Advogado Criminalista | Tribunal do Júri | Família e Sucessões | Imobiliário | Tecnologia e Inovação
 
 [![Advogado](https://img.shields.io/badge/Advogado-OAB%2FSP_377.887-14213D?style=for-the-badge&logo=scales&logoColor=white)](https://montanarini.com.br/)
@@ -20,7 +22,7 @@ Sou advogado e fundador da **Montanarini Advocacia**, escritório multidisciplin
 
 A experiência na advocacia despertou meu interesse pelo desenvolvimento de soluções tecnológicas para os desafios que enfrento diariamente na administração do escritório.
 
-Atualmente, estudo **inteligência artificial, programação em Python, automação e Legal Tech**. Desenvolvo, com o auxílio da inteligência artificial, projetos próprios voltados à gestão do escritório, à organização das rotinas profissionais e à automação de tarefas administrativas.
+Atualmente, aprofundo meus conhecimentos em **inteligência artificial, agentes de IA e automação**. Desenvolvo, com o auxílio da inteligência artificial, projetos próprios voltados à gestão do escritório, à organização das rotinas profissionais e à automação de tarefas administrativas.
 
 É no exercício da advocacia que identifico os problemas para os quais procuro desenvolver soluções.
 
@@ -82,7 +84,6 @@ Minha participação nessas comissões permite acompanhar e contribuir para as d
 ![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![NotebookLM](https://img.shields.io/badge/NotebookLM-1A73E8?style=flat-square&logo=googlenotebooklm&logoColor=white)
 ![Automation](https://img.shields.io/badge/Automação-0F766E?style=flat-square&logo=probot&logoColor=white)
-![Legal Tech](https://img.shields.io/badge/Legal_Tech-14213D?style=flat-square&logo=readthedocs&logoColor=white)
 
 </div>
 
